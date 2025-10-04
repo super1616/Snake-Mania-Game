@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.body{
+    background:url("vecteezy_happy-chinese-new-year-2025-snake-zodiac-with-abstract_53489210.jpg");
+    min-height: 100vh;
+    background-size: 100vw 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#scoreBox{
+    position: absolute;
+    top: 9px;
+    right: 200px;
+    font-size: 30px;
+    color: rgb(199, 113, 1);
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #000000;
+    font-family: "Open Sans", sans-serif;
+}
+#highscoreBox{
+    position: absolute;
+    top: 59px;
+    right: 100px;
+    font-size: 30px;
+    color: rgb(199, 113, 1);
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #000000;
+    font-family: "Open Sans", sans-serif;
+}
+
+#board{
+    background: linear-gradient(rgb(240, 180, 70),rgb(243, 124, 13));
+    width: 90vmin;
+    height:70vmin;
+    border: 3px solid  rgb(199, 113, 1);
+    display: grid;
+    grid-template-rows: repeat(18,1fr);
+    grid-template-columns: repeat(18,1fr);
+}
+.head{
+    background: linear-gradient(rgb(184, 8, 75),rgb(182, 34, 182));
+    border: 2px solid rgb(48, 1, 48);
+    transform: scale(1.02);
+    border-radius: 9px;
+
+}
+.snake{
+    background-color: rgb(44, 1, 44);
+    border: .25vim solid rgb(48, 1, 48);
+    border-radius: 12px;
+
+}
+.food{
+    background-color: rgb(219, 219, 32);
+    border: .25vim solid white;
+    border-radius: 8px;
+
+}
